@@ -1,0 +1,18 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Outils / éditeurs
+.idea/
+.vscode/
+.DS_Store
+
+# Sorties matplotlib éventuelles (on garde demo.png, versionné volontairement)
+*.svg
+*.pdf
